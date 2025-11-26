@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/bootstrap/js/bootstrap.min.js">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="style.css">
+  <title>Dashboard</title>
+</head>
+
+<body>
+  <!-- sidebar -->
+  <div class="sidebar">
+    <h1>WeTube</h1>
+    <div class="link1">
+      <a href="dashboard.html" class="dash"><i class='bx bxs-dashboard' style='color:#fdfafa'></i>My Videos</a>
+    </div>
+      <div class="link2">
+        <a href="index.html" class="logout">Logout</a>
+      </div>
+  </div>
+  <!-- content -->
+  <div class="content">
+    <!-- header -->
+      <div class="header">
+        <input type="text" class="search" id="myInput" onkeyup="myFunction()" placeholder="&nbsp; search for Videos">
+        <!-- ------------------------------------------------- -->
+        <div class="name">
+          <h2>Welcome</h2>
+          <p id="showUsername" class="showUsername"></p>
+        </div>
+      </div>
+      <!-- videos -->
+
+      <div id="myVideos" class="list">
+        <ul id="myUL">
+          <div class="li">
+            <li><a href="#" id="ad1"><iframe id="video1" width="550" height="315"
+                  src="" title="YouTube video player"
+                  frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                 <div id="title1"></div>
+              </a>
+            </li>
+
+            <li><a href="#" id="ad2"><iframe id="video2" width="550" height="315"
+               src="" title="YouTube video player"
+                frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <div id="title2"></div>
+              </a>
+            </li>
+
+            <li><a href="#" id="ad3">
+              <iframe id="video3" width="550" height="315"
+                src="" title="YouTube video player"
+                frameborder="0" allow="accelerometer; 
+                autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <div id="title3"></div>
+            </a>
+          </li>
+          </div>
+  
+          <div class="li">
+            <li>
+              <a href="#" id="ad4">
+                <iframe id="video4" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer; 
+                    autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <div id="title4"></div>
+              </a>
+            </li>
+            <li><a href="#" id="ad5">
+                <iframe id="video5" width="550" height="315"
+                  src="" title="YouTube video player"
+                  frameborder="0" allow="accelerometer; 
+                  autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title5"></div>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" id="ad6">
+                <iframe id="video6" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer; 
+                    autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <div id="title6"></div>
+              </a>
+            </li>
+          </div>
+  
+          <div class="li">
+            <li>
+              <a href="#" id="ad7">
+                <iframe id="video7" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer;
+                     autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title7"></div>
+              </a>
+            </li>
+            <li><a href="#" id="ad8">
+                <iframe id="video8" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer;
+                   autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title8"></div>
+              </a>
+            </li>
+            <li>
+              <a href="#" id="ad9">
+                <iframe id="video9" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer;
+                     autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title9"></div>
+              </a>
+            </li>
+          </div>
+
+          <div class="li">
+            <li>
+              <a href="#" id="ad10">
+                <iframe id="video10" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer; 
+                    autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title10"></div>
+              </a>
+            </li>
+            <li><a href="#" id="ad11">
+              <iframe id="video11" width="550" height="315" src=""
+               title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+               referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+               <div id="title11"></div>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" id="ad12">
+                <iframe id="video12" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer; 
+                    autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title12"></div>
+              </a>
+            </li>
+          </div>
+          <!-- ----------------------------------------------------------------------------------------- -->
+
+          <div class="li">
+            <li><a href="#" id="ad13"><iframe id="video13" width="550" height="315"
+                  src="" title="YouTube video player"
+                  frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                 <div id="title13"></div>
+              </a>
+            </li>
+
+            <li><a href="#" id="ad14"><iframe id="video14" width="550" height="315"
+               src="" title="YouTube video player"
+                frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <div id="title14"></div>
+              </a>
+            </li>
+
+            <li><a href="#" id="ad15">
+              <iframe id="video15" width="550" height="315"
+                src="" title="YouTube video player"
+                frameborder="0" allow="accelerometer; 
+                autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <div id="title15"></div>
+            </a>
+          </li>
+          </div>
+  
+          <div class="li">
+            <li>
+              <a href="#" id="ad16">
+                <iframe id="video16" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer; 
+                    autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <div id="title16"></div>
+              </a>
+            </li>
+            <li><a href="#" id="ad17">
+                <iframe id="video17" width="550" height="315"
+                  src="" title="YouTube video player"
+                  frameborder="0" allow="accelerometer; 
+                  autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title17"></div>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" id="ad18">
+                <iframe id="video18" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer; 
+                    autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <div id="title18"></div>
+              </a>
+            </li>
+          </div>
+  
+          <div class="li">
+            <li>
+              <a href="#" id="ad19">
+                <iframe id="video19" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer;
+                     autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title19"></div>
+              </a>
+            </li>
+            <li><a href="#" id="ad20">
+                <iframe id="video20" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer;
+                   autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title20"></div>
+              </a>
+            </li>
+            <li>
+              <a href="#" id="ad21">
+                <iframe id="video21" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer;
+                     autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title21"></div>
+              </a>
+            </li>
+          </div>
+
+          <div class="li">
+            <li>
+              <a href="#" id="ad22">
+                <iframe id="video22" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer; 
+                    autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title22"></div>
+              </a>
+            </li>
+            <li><a href="#" id="ad23">
+              <iframe id="video23" width="550" height="315" src=""
+               title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+               referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+               <div id="title23"></div>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" id="ad24">
+                <iframe id="video24" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer; 
+                    autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title24"></div>
+              </a>
+            </li>
+          </div>
+          <div class="li">
+            <li>
+              <a href="#" id="ad25">
+                <iframe id="video25" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer;
+                     autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title25"></div>
+              </a>
+            </li>
+            <li><a href="#" id="ad26">
+                <iframe id="video26" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer;
+                   autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title26"></div>
+              </a>
+            </li>
+            <li>
+              <a href="#" id="ad27">
+                <iframe id="video27" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer;
+                     autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title27"></div>
+              </a>
+            </li>
+          </div>
+
+          <div class="li">
+            <li>
+              <a href="#" id="ad28">
+                <iframe id="video28" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer; 
+                    autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title28"></div>
+              </a>
+            </li>
+            <li><a href="#" id="ad29">
+              <iframe id="video29" width="550" height="315" src=""
+               title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+               referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+               <div id="title29"></div>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" id="ad30">
+                <iframe id="video30" width="550" height="315" src=""
+                  title="YouTube video player" frameborder="0" allow="accelerometer; 
+                    autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div id="title30"></div>
+              </a>
+            </li>
+          </div>
+        </ul>
+      </div>
+      <!-- -------------Ad---------------- -->
+      <div class="ad-popup" id="adPopup">
+        <div class="ad-content">
+          <h1>Advertisement</h1>
+          <p>This is an ad. click the button below to close</p>
+          <button class="close-btn" id="closeAdBtn">Close Ad</button>
+        </div>
+      </div>
+  </div>
+  <script src="assets/js/script.js">
+   
+  </script>
+</body>
+
+</html>
